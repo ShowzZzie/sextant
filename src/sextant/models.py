@@ -60,3 +60,16 @@ class NormalizedRecord(sqlmodel.SQLModel):
     first_seen: datetime.datetime
     last_seen: datetime.datetime
     closed_at: datetime.datetime | None = sqlmodel.Field(default=None)
+
+
+class JobRow(NormalizedRecord, table=True):
+    __table_args__ = (
+        (sqlmodel.UniqueConstraint("source", "external_id", name="unique_listing_id")),
+    )
+    id: int | None = sqlmodel.Field(default=None, primary_key=True)
+    departments: list[str] = sqlmodel.Field(
+        default_factory=list, sa_column=sqlmodel.Column(sqlmodel.JSON)
+    )
+    locations: list[str] = sqlmodel.Field(
+        default_factory=list, sa_column=sqlmodel.Column(sqlmodel.JSON)
+    )
