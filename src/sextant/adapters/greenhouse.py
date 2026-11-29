@@ -57,7 +57,7 @@ def parse(
             ).astimezone(datetime.UTC),
             description=soup.get_text("\n", strip=True),
             salary_source=SalarySource.NONE,
-            first_seen=seen_at,  # will need logic, checking against existing logic. Right now we just make new records every time
+            first_seen=seen_at,
             last_seen=seen_at,
         )
         final_list.append(record)
