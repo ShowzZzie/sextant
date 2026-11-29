@@ -26,6 +26,7 @@ class EmploymentType(StrEnum):
     FULLTIME = "fulltime"
     PARTTIME = "parttime"
     INTERNSHIP = "internship"
+    CONTRACT = "contract"
     OTHER = "other"
 
 
