@@ -5,7 +5,13 @@ import pathlib
 import pytest
 
 from sextant.adapters.ashby import parse
-from sextant.models import EmploymentType, NormalizedRecord, SalaryPeriod, WorkType
+from sextant.models import (
+    EmploymentType,
+    NormalizedRecord,
+    SalaryPeriod,
+    SalarySource,
+    WorkType,
+)
 
 SEEN_AT = datetime.datetime(2026, 11, 1, 12, 0, tzinfo=datetime.UTC)
 
@@ -97,3 +103,25 @@ def test_salary_period_ashby(
     recs = load_ashby
     rec = next(rec for rec in recs if rec.external_id == ashby_id)
     assert rec.salary_period == expected_salary_period
+
+
+def test_null_salary_ashby(load_ashby: list[NormalizedRecord]) -> None:
+    recs = load_ashby
+    test_job = next(
+        rec for rec in recs if rec.external_id == "988016e1-de50-42be-925a-438b97291c5d"
+    )
+    assert test_job.salary_source == SalarySource.NONE
+    assert test_job.salary_min is None
+    assert test_job.salary_max is None
+
+
+def test_filled_salary_ashby(load_ashby: list[NormalizedRecord]) -> None:
+    recs = load_ashby
+    test_job = next(
+        rec for rec in recs if rec.external_id == "c414f15f-60c4-40b5-a896-d2ad6c7f4415"
+    )
+    assert test_job.salary_source == SalarySource.API
+    assert test_job.salary_min == 165400
+    assert test_job.salary_max == 285000
+    assert test_job.salary_currency == "USD"
+    assert test_job.salary_period == SalaryPeriod.YEARLY
