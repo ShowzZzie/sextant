@@ -2,9 +2,9 @@ import datetime
 import html
 from typing import Any
 
-import httpx
 from bs4 import BeautifulSoup
 
+from sextant import http_client
 from sextant.models import NormalizedRecord, SalarySource, SourceAPI, WorkType
 
 WORK_TYPE_MAP: dict[str, WorkType] = {
@@ -19,10 +19,7 @@ def fetch(token: str) -> dict[str, Any]:
     company_board_url = (
         f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true"
     )
-    resp = httpx.get(company_board_url)
-    resp.raise_for_status()
-    result: dict[str, Any] = resp.json()
-    return result
+    return http_client.get_json(company_board_url)
 
 
 def parse(

@@ -1,8 +1,7 @@
 import datetime
 from typing import Any
 
-import httpx
-
+from sextant import http_client
 from sextant.models import (
     EmploymentType,
     NormalizedRecord,
@@ -32,10 +31,7 @@ SALARY_PERIOD_MAP: dict[str, SalaryPeriod] = {
 def fetch(token: str) -> dict[str, Any]:
     """Retrieve the JSON file from the internet"""
     company_board_url = f"https://api.ashbyhq.com/posting-api/job-board/{token}?includeCompensation=true"
-    resp = httpx.get(company_board_url)
-    resp.raise_for_status()
-    result: dict[str, Any] = resp.json()
-    return result
+    return http_client.get_json(company_board_url)
 
 
 def parse(
