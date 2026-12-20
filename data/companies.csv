@@ -9,7 +9,7 @@ Clay,R1,Forbes AI 50 | Sequoia Capital; AI investments,AI go-to-market tools,,as
 Cognition,R1;R3,"Forbes AI 50 | Khosla Ventures, Enterprise investments | Accel; AI investments",AI coding agents,yes,ashby,cognition,103,0,2026-10-18,https://jobs.ashbyhq.com/cognition,,high
 Cohere,R1,Forbes AI 50 | Index Ventures; AI/ML Focused Companies,AI model developer,,ashby,cohere,118,0,2026-10-18,https://jobs.ashbyhq.com/cohere,,high
 Crusoe,R1,"Forbes AI 50 | Spark Capital, AI Investments",AI data center builder,,ashby,crusoe,350,0,2026-10-18,https://jobs.ashbyhq.com/crusoe,,high
-Cursor,R1;R3,Forbes AI 50 | a16z; Enterprise and Infra companies | Accel; AI investments,AI coding software,yes,ashby,cursor,133,0,2026-10-18,https://cursor.com/careers,,high
+Cursor,R1;R3,Forbes AI 50 | a16z; Enterprise and Infra companies | Accel; AI investments,AI coding software,yes,custom,,,,2026-12-20,https://cursor.com/careers,own careers site (cursor.com/careers/<slug>); Ashby board 404 since Dec 2026,
 Cyera,R1,"Forbes AI 50 | Spark Capital, AI Investments",AI data security,,custom,,,,2026-10-18,https://www.cyera.com/careers,,
 Databricks,R1;R4,Forbes AI 50 | a16z; Enterprise and Infra companies | R4 seed (Sextant §5.3),Data storage and analytics,,greenhouse,databricks,898,0,2026-10-18,https://job-boards.greenhouse.io/databricks,,high
 Decagon,R1;R3,Forbes AI 50 | Index Ventures; AI/ML Focused Companies | a16z; Enterprise and Infra companies,AI agents for customer service,yes,ashby,decagon,143,0,2026-10-18,https://jobs.ashbyhq.com/decagon,,high
@@ -173,7 +173,7 @@ Flowdesk,R1,VivaTech Top 100 Rising European Startups,FinTech,,greenhouse,flowde
 Nevis,R1,VivaTech Top 100 Rising European Startups,FinTech,,ashby,nevis,23,0,2026-10-18,https://www.neviswealth.com/careers,,high
 Finom,R1,VivaTech Top 100 Rising European Startups,FinTech,,lever,pnlfin,99,0,2026-10-18,https://jobs.eu.lever.co/pnlfin,,high
 Insurely,R1,VivaTech Top 100 Rising European Startups,FinTech,,custom,,,,2026-10-18,https://careers.insurely.com/,,
-Truelayer,R1,VivaTech Top 100 Rising European Startups,FinTech,,greenhouse,truelayer,3,1,2026-10-18,https://truelayer.com/careers/,,high
+Truelayer,R1,VivaTech Top 100 Rising European Startups,FinTech,,ashby,truelayer,3,1,2026-12-20,https://jobs.ashbyhq.com/truelayer,moved Greenhouse -> Ashby (Dec 2026); job_count from 2026-10-18,high
 Flatpay,R1,VivaTech Top 100 Rising European Startups,FinTech,,custom,,,,2026-10-18,https://www.flatpay.com/career-v2,,
 Midas,R1,VivaTech Top 100 Rising European Startups | Creandum; AI investments,FinTech,,lever,getmidas,14,0,2026-10-18,https://www.getmidas.com/,,high
 Taktile,R1,VivaTech Top 100 Rising European Startups | Balderton Capital; AI & Machine Learning investments,FinTech,,ashby,taktile,33,0,2026-10-18,https://jobs.ashbyhq.com/taktile,,high
@@ -193,7 +193,7 @@ CarOnSale,R1,VivaTech Top 100 Rising European Startups | Creandum; AI investment
 NEURA Robotics,R1,VivaTech Top 100 Rising European Startups,Physical AI & Robotics,,custom,,,,2026-10-18,https://jobs.neura-robotics.com/,,
 Dexory,R1,VivaTech Top 100 Rising European Startups | Atomico; Enterprise AI and Automation investments,Physical AI & Robotics,,greenhouse,dexory,31,0,2026-10-18,https://job-boards.eu.greenhouse.io/dexory,,high
 Synthflow AI,R1,VivaTech Top 100 Rising European Startups | Accel; AI investments,AI Voice & Conversational,,custom,,,,2026-10-18,https://jobs.deel.com/synthflow-ai,,
-Parloa,R1,VivaTech Top 100 Rising European Startups,AI Voice & Conversational,,greenhouse,parloa,54,0,2026-10-18,https://job-boards.eu.greenhouse.io/parloa,,high
+Parloa,R1,VivaTech Top 100 Rising European Startups,AI Voice & Conversational,,ashby,parloa,54,0,2026-12-20,https://jobs.ashbyhq.com/parloa,moved Greenhouse -> Ashby (Dec 2026); job_count from 2026-10-18,high
 GetVocal AI,R1,VivaTech Top 100 Rising European Startups | Creandum; AI investments,AI Voice & Conversational,,custom,,,,2026-10-18,https://www.getvocal.ai/,,
 Gladia,R1,VivaTech Top 100 Rising European Startups | Sequoia Capital; AI investments,AI Voice & Conversational,,ashby,gladia,4,0,2026-10-18,https://jobs.ashbyhq.com/gladia,,high
 Emma,R1,VivaTech Top 100 Rising European Startups,EdTech,,unknown,,,,2026-10-18,,,
@@ -202,7 +202,7 @@ ICEYE,R1;R4,VivaTech Top 100 Rising European Startups | R4 seed (Sextant §5.3),
 Isar Aerospace,R1,VivaTech Top 100 Rising European Startups,SpaceTech,,greenhouse,isaraerospace,119,0,2026-10-18,https://isaraerospace.com/career,,high
 LAP Coffee,R1,VivaTech Top 100 Rising European Startups,Consumer & Lifestyle,,unknown,,,,2026-10-18,,,
 HOLY,R1,VivaTech Top 100 Rising European Startups,Consumer & Lifestyle,,custom,,,,2026-10-18,https://weareholy.notion.site/Work-at-HOLY-c7cdff26df2b4b23963597c6b1b6eea6?pvs=4,,
-Nothing Technology,R1,VivaTech Top 100 Rising European Startups,Consumer & Lifestyle,,greenhouse,nothing,8,0,2026-10-18,https://nothing.tech/pages/careers,,high
+Nothing Technology,R1,VivaTech Top 100 Rising European Startups,Consumer & Lifestyle,,custom,,,,2026-12-20,https://join.nothing.tech/careers/,Kula ATS (join.nothing.tech); Greenhouse board 404 since Dec 2026,
 Lawhive,R1,VivaTech Top 100 Rising European Startups | Balderton Capital; AI & Machine Learning investments,LegalTech,,ashby,lawhive,7,0,2026-10-18,https://jobs.ashbyhq.com/lawhive,,high
 Summize,R1,VivaTech Top 100 Rising European Startups,LegalTech,,custom,,,,2026-10-18,https://careers.summize.com,,
 Solve Intelligence,R1,VivaTech Top 100 Rising European Startups,LegalTech,,ashby,solveintelligence,17,0,2026-10-18,https://jobs.ashbyhq.com/solveintelligence,,high
@@ -231,7 +231,7 @@ Sona,R1,VivaTech Top 100 Rising European Startups,HR Tech,,ashby,sona,13,0,2026-
 simpleclub,R1,VivaTech Top 100 Rising European Startups,HR Tech,,custom,,,,2026-10-18,https://simpleclub.com/careers,,
 Skello,R1,VivaTech Top 100 Rising European Startups,HR Tech,,teamtailor,skello,0,0,2026-10-18,,,medium
 WorkFlex,R1,VivaTech Top 100 Rising European Startups,HR Tech,,custom,,,,2026-10-18,https://careers.workflex.com,,
-Jack&Jill,R1,VivaTech Top 100 Rising European Startups,HR Tech,,ashby,jack-jill-external-ats,9,0,2026-10-18,https://jackandjill.ai/careers,,high
+Jack&Jill,R1,VivaTech Top 100 Rising European Startups,HR Tech,,ashby,jack-jill,9,0,2026-12-20,https://jobs.ashbyhq.com/jack-jill,token changed from jack-jill-external-ats (Dec 2026); job_count from 2026-10-18,high
 lemlist,R1,VivaTech Top 100 Rising European Startups,MarTech,,ashby,lemlist,12,0,2026-10-18,https://jobs.ashbyhq.com/lemlist,,high
 Smartness,R1,VivaTech Top 100 Rising European Startups,Travel Tech,,unknown,,,,2026-10-18,https://www.smartness.com/en/work-with-us,,
 Mews,R1,VivaTech Top 100 Rising European Startups,Travel Tech,,greenhouse,mewssystems,33,0,2026-10-18,https://www.mews.com/en/careers,,high
@@ -271,7 +271,7 @@ Armadin,R3,"Menlo Portfolio, Focus = AI | Accel; AI investments","Armadin is bui
 Delphi,R3,"Menlo Portfolio, Focus = AI | Sequoia Capital; AI investments","Delphi turns your expertise into a 24/7 Digital Mind—ready to teach, advise, and scale your impact.",yes,ashby,delphi,5,0,2026-10-18,https://jobs.ashbyhq.com/delphi,,high
 Eve,R3,"Menlo Portfolio, Focus = AI | a16z; Enterprise and Infra companies","Eve is the legal AI platform built for the full plaintiff case lifecycle: handle more cases, reduce time on desk, and increase settlement values.",yes,greenhouse,eve,18,0,2026-10-18,https://www.eve.legal/careers,,high
 Factory,R3,"Menlo Portfolio, Focus = AI | Khosla Ventures, Enterprise investments | Sequoia Capital; AI investments","Factory brings autonomy to software engineering with Droids that automate coding, testing, and deployment for startups and enterprises.",yes,ashby,factory,60,0,2026-10-18,https://jobs.ashbyhq.com/factory,,high
-Graphite,R3,"Menlo Portfolio, Focus = AI | a16z; Enterprise and Infra companies | Accel; AI investments","Graphite is an AI-powered developer productivity platform that helps developers create, review, and merge smaller code changes, stay unblocked, and ship faster.",yes,ashby,graphite,7,0,2026-10-18,https://graphite.com/careers,,high
+Graphite,R3,"Menlo Portfolio, Focus = AI | a16z; Enterprise and Infra companies | Accel; AI investments","Graphite is an AI-powered developer productivity platform that helps developers create, review, and merge smaller code changes, stay unblocked, and ship faster.",yes,custom,,,,2026-12-20,https://graphite.com/careers,no open roles listed (checked 2026-12-20); Ashby board 404,
 Higgsfield,R3,"Menlo Portfolio, Focus = AI | Accel; AI investments","Higgsfield combines cinematic intelligence and a unified creative workflow, giving creators, marketing agencies, and filmmakers the power to produce cinematic-quality video and visuals at any scale.",yes,ashby,higgsfieldai,94,0,2026-10-18,https://jobs.ashbyhq.com/higgsfieldai,,high
 Matik,R3,"Menlo Portfolio, Focus = AI | a16z; Enterprise and Infra companies","Matik enables companies to personalize data-driven content in minutes, adding tailored numbers, tables, and charts directly into decks and PDFs.",yes,greenhouse,matik,1,0,2026-10-18,https://job-boards.greenhouse.io/matik,content automation; AI-native?; approved by JK 17 Oct,high
 Modal,R3,"Menlo Portfolio, Focus = AI | Accel; AI investments | Creandum; AI investments","Modal is a serverless compute platform that makes it easy for developers to run compute-intensive workloads like ML inference, fine-tuning, and batch jobs.",yes,ashby,modal,43,0,2026-10-18,https://jobs.ashbyhq.com/modal,,high
